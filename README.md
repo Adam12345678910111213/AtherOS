@@ -1,6 +1,11 @@
 # AtherOS 1.0
 
-**AtherOS** is a modern, lightweight 64-bit operating system project featuring both a custom bare-metal Rust kernel (`x86_64-unknown-none`) and a ready-to-boot **Desktop Live ISO Edition** built for real hardware and virtual machines.
+**AtherOS** is a 64-bit operating system project featuring both a custom bare-metal Rust kernel (`x86_64-unknown-none`) and a ready-to-boot **Hybrid Desktop Live ISO Edition** for real PCs (BIOS & UEFI) and QEMU.
+
+## Video Walkthrough
+
+Watch the full architecture overview and live system capture on YouTube:
+- **YouTube:** https://www.youtube.com/watch?v=c3sdGRSC1nI
 
 ## Key Features
 
@@ -14,6 +19,11 @@
 
 1. Download **`AtherOS.iso`** from the [Releases](../../releases) section.
 2. Flash it to a USB drive using **Rufus** (select **DD Image mode** for Legacy BIOS or **ISO mode** for UEFI) or boot it directly in **QEMU / VirtualBox**.
+
+## Community & Support
+
+Found a bug, need help booting on your hardware, or want to suggest features for AtherOS 1.1?
+- **Reddit Community:** https://reddit.com
 
 ## License
 
