@@ -28,7 +28,7 @@ Watch the full architecture overview and live system capture on YouTube:
 ## Community & Support
 
 Found a bug, need help booting on your hardware, or want to suggest features for AtherOS 1.1?
-- **Reddit Community:** https://reddit.com
+* Reddit Community: [r/AtherOS](https://www.reddit.com/r/AtherOS/)
 
 ## License
 
