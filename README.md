@@ -15,6 +15,11 @@ Watch the full architecture overview and live system capture on YouTube:
 - **Hidden Windows-Style God Mode:** Create a folder named `GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}` on the desktop (or press `Win + G`) to unlock the full system control panel.
 - **Bare-Metal Rust Kernel (`kernel/`):** Includes the original custom `no_std` Rust kernel with a 4 MB heap allocator, PS/2 drivers, NE2000 PCI networking, and TCP/IP stack.
 
+## System Requirements
+
+- **Live Desktop ISO:** 2 GB RAM minimum (4 GB recommended)
+- **Rust Kernel (kernel/):** 16 MB RAM minimum
+
 ## Download & Boot
 
 1. Download **`AtherOS.iso`** from the [Releases](../../releases) section.
